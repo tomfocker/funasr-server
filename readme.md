@@ -1,3 +1,7 @@
+> [!WARNING]
+> **归档提示 / Archived Repository**：本项目已停止维护并设为只读历史存档。
+> Video Cuter 已重构收口为单一纯净前端仓库 👉 [`tomfocker/video-cuter`](https://github.com/tomfocker/video-cuter)（浏览器本地无损裁剪 + 可选外部语音引擎插件架构）。本仓库仅保留历史代码与文档参考。
+
 # funasr-server
 
 一个面向 Docker 部署的 `Fun-ASR-Nano` HTTP 识别服务。
